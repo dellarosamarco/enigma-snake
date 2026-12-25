@@ -9,7 +9,7 @@ Everything in the game was made for this project. No third-party picture, sound,
 | `Assets/Resources/Levels` | 3 made by hand, the rest by `Tools/Generator` | Yes, own work |
 | Source code | Written for this project | Yes, own work |
 | Unity 6 and its packages (`com.unity.ugui`, built-in modules) | Unity Technologies | Under the Unity terms and the Unity Companion License |
-| `Assets/Resources/Fonts/Main.ttf` or `.otf` | **Not included**: added before the build | Its licence must be added to this table |
+| `Assets/Resources/Fonts/Main.ttf` or `.otf` | Exo 2 SemiBold, The Exo 2 Project Authors, SIL Open Font License 1.1 (`OFL-Exo2.txt` next to it) | Yes |
 
 Without `Fonts/Main` the game uses the font built into Unity (LegacyRuntime).
 
