@@ -156,7 +156,8 @@ namespace EnigmaSnake
             Toggle(d, 2, "icon_pad", "pad", () => p.Pad, v => p.Pad = v);
             Ui.At(R(Ui.TextButton(d, Loc.T("reset"), Theme.Bad, AskReset, null, 44)), 0.5f, 1, 0, -640, 780, 130);
             Ui.At(Ui.Label(d, Loc.T("about") + "\n" + Application.version, 34, Theme.Quiet).rectTransform, 0.5f, 0, 0, 220, 820, 110);
-            Ui.At(R(Ui.TextButton(d, Loc.T("close"), Theme.Good, A.CloseDialog)), 0.5f, 0, 0, 50, 520, 140);
+            Ui.At(R(Ui.TextButton(d, "Privacy", Theme.Quiet, () => Application.OpenURL("https://github.com/dellarosamarco/policies/blob/main/enigma-snake-privacy-policy.md"), null, 44)), 0.5f, 0, -205, 50, 370, 140);
+            Ui.At(R(Ui.TextButton(d, Loc.T("close"), Theme.Good, A.CloseDialog)), 0.5f, 0, 205, 50, 370, 140);
         }
 
         private static void Toggle(Transform d, int row, string icon, string key, Func<bool> get, Action<bool> set)
