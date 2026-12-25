@@ -1,0 +1,20 @@
+{
+    "name": "EnigmaSnake.Editor",
+    "rootNamespace": "",
+    "references": [
+        "EnigmaSnake.Core",
+        "EnigmaSnake.Game",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
